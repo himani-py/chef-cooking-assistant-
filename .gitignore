@@ -1,0 +1,81 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# turbo / build cache
+.turbo/
+.next-cache/
+
+# pnpm store
+.pnpm-store/
+
+# editor settings (allow shared recommended settings)
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# additional logs
+*.log
+lerna-debug.log*
+
+# speech synthesis generated assets
+public/generated-audio/
+
+# distribution
+dist/
+
+# caches
+.cache/
+.eslintcache
+stylelintcache/
+
+# temp files
+tmp/
+temp/
+**/*.swp
+
+# pid / runtime
+*.pid
+*.pid.lock
+*.seed
+
+# Ignore all env except example if added later
+!.env.example
